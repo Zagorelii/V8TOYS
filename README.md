@@ -12,6 +12,10 @@ Feel the vibration. Hear the deep V8 rumble. Rev it up, watch the mechanics come
 
 [![V8TOYS 426 HEMI engine simulator — actual 3D model](media/426-hemi.jpg)](https://v8toys.online/?utm_source=github&utm_medium=referral&utm_campaign=v8toys_showcase)
 
+## Latest update
+
+**31 Dec 2026 — public showcase launched.** Follow the [official update announcements](https://github.com/Zagorelii/V8TOYS/issues/1) and subscribe to the thread for notifications after each confirmed website update. [Full development journal](CHANGELOG.md).
+
 ## Built around sound and mechanical detail
 
 V8TOYS is a free interactive browser-based engine simulator for petrolheads who care about the way an engine looks, moves and sounds.
