@@ -11,12 +11,12 @@ Verified public milestones are recorded here. Work in progress is not a released
 - Existing engine sound, physics, virtual dyno and controls remain unchanged.
 - Confirmed the live workshop and mode switching. Performance on real GPU-equipped desktop and mobile devices remains to be tested.
 
-### Development note — accessory drive (hosting confirmation pending)
+### Accessory drive — released and verified on the live site
 
 - Corrected the drive belt to follow common tangents and curved pulley grooves instead of a pointed path.
 - Refined the existing alternator housing with cast end frames, ribs and recessed ventilation slots.
 - Local CPU-rendered comparison and 45 test packets passed. Mechanics and slow-motion images remain pixel-identical to the preceding garage build; no additional draw commands, under 1% more triangles in the mobile model.
-- Changes are committed to the working version; the live hosting release has not yet been confirmed. Real-device performance remains to be checked.
+- Confirmed deployment on the live simulator; visually inspected the front accessory drive and tested switching between both engine views. The browser used CPU fallback because WebGL was unavailable, so real-device GPU performance remains to be checked.
 
 ## 2027-01-01 — 426 HEMI engine history
 

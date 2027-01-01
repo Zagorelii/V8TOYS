@@ -15,7 +15,7 @@ V8TOYS 是一款免费的浏览器发动机模拟器，专为热爱汽车和机�
 
 ## 最新更新
 
-**2027 年 1 月 1 日 — V8TOYS GARAGE 支持两种查看模式。** 完整发动机和机械结构模式均保留车库背景，照明得到改善。皮带走向和发电机外壳细节的改进已通过本地测试并提交，等待确认网站部署。[体验模拟器](https://v8toys.online/) · [HEMI 发动机历史](https://v8toys.online/zh/engines/426-hemi/) · [官方更新公告](https://github.com/Zagorelii/V8TOYS/issues/1) · [完整更新日志](CHANGELOG.md)。
+**2027 年 1 月 1 日 — V8TOYS GARAGE 支持两种查看模式。** 完整发动机和机械结构模式均保留车库背景，照明得到改善。皮带走向和发电机外壳细节的改进已上线，并通过网站目视检查。[体验模拟器](https://v8toys.online/) · [HEMI 发动机历史](https://v8toys.online/zh/engines/426-hemi/) · [官方更新公告](https://github.com/Zagorelii/V8TOYS/issues/1) · [完整更新日志](CHANGELOG.md)。
 
 ## 让你的汽车音响响起 V8 的轰鸣
 
