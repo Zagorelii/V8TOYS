@@ -14,7 +14,7 @@ Feel the vibration. Hear the deep V8 rumble. Rev it up, watch the mechanics come
 
 ## Latest update
 
-**1 Jan 2027 — V8TOYS GARAGE is live.** The 426 HEMI now sits in an illuminated workshop with a lightweight static backdrop and clearer detail. [Try the simulator](https://v8toys.online/) · [Explore the HEMI's history](https://v8toys.online/en/engines/426-hemi/) · [Official update announcements](https://github.com/Zagorelii/V8TOYS/issues/1) · [Full development journal](CHANGELOG.md).
+**1 Jan 2027 — V8TOYS GARAGE: both engine views.** The workshop backdrop now stays visible in the assembled engine and mechanics views, with improved lighting. The corrected belt routing and more detailed alternator housing are tested and committed; hosting verification is pending. [Try the simulator](https://v8toys.online/) · [Explore the HEMI's history](https://v8toys.online/en/engines/426-hemi/) · [Official update announcements](https://github.com/Zagorelii/V8TOYS/issues/1) · [Full development journal](CHANGELOG.md).
 
 ## Built around sound and mechanical detail
 

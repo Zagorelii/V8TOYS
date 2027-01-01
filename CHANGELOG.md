@@ -7,9 +7,16 @@ Verified public milestones are recorded here. Work in progress is not a released
 ## 2027-01-01 — V8TOYS GARAGE
 
 - Improved engine lighting and introduced an original static workshop backdrop on the main simulator, with lightweight desktop and mobile images.
-- The existing mechanics view retains a neutral background for visibility; switching back restores the garage. No extra page or mode was added.
+- The workshop backdrop is now confirmed in both assembled and mechanics views, with brighter internal detail. No extra page or mode was added.
 - Existing engine sound, physics, virtual dyno and controls remain unchanged.
 - Confirmed the live workshop and mode switching. Performance on real GPU-equipped desktop and mobile devices remains to be tested.
+
+### Development note — accessory drive (hosting confirmation pending)
+
+- Corrected the drive belt to follow common tangents and curved pulley grooves instead of a pointed path.
+- Refined the existing alternator housing with cast end frames, ribs and recessed ventilation slots.
+- Local CPU-rendered comparison and 45 test packets passed. Mechanics and slow-motion images remain pixel-identical to the preceding garage build; no additional draw commands, under 1% more triangles in the mobile model.
+- Changes are committed to the working version; the live hosting release has not yet been confirmed. Real-device performance remains to be checked.
 
 ## 2027-01-01 — 426 HEMI engine history
 
