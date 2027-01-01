@@ -14,7 +14,7 @@ Feel the vibration. Hear the deep V8 rumble. Rev it up, watch the mechanics come
 
 ## Latest update
 
-**31 Dec 2026 — public showcase launched.** Follow the [official update announcements](https://github.com/Zagorelii/V8TOYS/issues/1) and subscribe to the thread for notifications after each confirmed website update. [Full development journal](CHANGELOG.md).
+**1 Jan 2027 — 426 HEMI engine history is live.** Explore its racing origins, production years, factory cars, tuning milestones and cult status in our illustrated [engine history](https://v8toys.online/en/engines/426-hemi/). [Official update announcements](https://github.com/Zagorelii/V8TOYS/issues/1) · [Full development journal](CHANGELOG.md).
 
 ## Built around sound and mechanical detail
 

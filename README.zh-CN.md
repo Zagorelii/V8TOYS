@@ -15,7 +15,7 @@ V8TOYS 是一款免费的浏览器发动机模拟器，专为热爱汽车和机�
 
 ## 最新更新
 
-**2026 年 12 月 31 日 — 项目公开展示页上线。** 订阅[官方更新公告](https://github.com/Zagorelii/V8TOYS/issues/1)，获取每次确认上线的更新通知。[完整更新日志](CHANGELOG.md)。
+**2027 年 1 月 1 日 — 426 HEMI 发动机历史上线。** [图文专题](https://v8toys.online/zh/engines/426-hemi/) 介绍其赛车起源、生产年代、原厂车型、改装历程与传奇地位。[官方更新公告](https://github.com/Zagorelii/V8TOYS/issues/1) · [完整更新日志](CHANGELOG.md)。
 
 ## 让你的汽车音响响起 V8 的轰鸣
 
